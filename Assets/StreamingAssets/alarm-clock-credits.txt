@@ -1,0 +1,28 @@
+PHYSICAL ALARM CLOCK — ASSET AND SOUND CREDITS
+
+Alarm Clock 01, Poly Haven:
+Modeling and Texturing: James Ray Cock. Rigging: Yann Kervran.
+https://polyhaven.com/a/alarm_clock_01
+CC0 1.0: https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Adaptation: original whole rig pose captured as rigid mesh parts;
+original connected rear stand and two round rear heads separated from
+the body; height normalized to 0.32 metres; front changed to negative Z.
+Original geometry, custom smooth normals, UVs and PBR artwork retained.
+Runtime interaction, winding-head wing grip and the additional alarm indicator are game additions.
+
+Morning clock alarm — Mixkit sound effect 1003.
+https://mixkit.co/free-sound-effects/alarm/
+Watch clock knob spin — Mixkit sound effect 1064.
+https://mixkit.co/free-sound-effects/clock/
+Wall clock tick tock — existing Mixkit sound effect 1060.
+https://mixkit.co/free-sound-effects/clock/
+
+Mixkit Sound Effects Free License:
+https://mixkit.co/license/#sfxFree
+Free use in commercial and non-commercial video games is permitted.
+Sound recordings are incorporated into this game; no ownership claim
+or standalone stock-audio redistribution is granted by this notice.
+New WAV files downloaded from ordinary public Mixkit download links on
+2026-10-15, unchanged. Detailed hashes/provenance are in project docs.

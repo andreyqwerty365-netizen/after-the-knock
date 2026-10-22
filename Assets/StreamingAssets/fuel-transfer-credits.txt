@@ -1,0 +1,9 @@
+Plastic Jerrycan by Ulan Cabanilla / Poly Haven.
+https://polyhaven.com/a/plastic_jerrycan
+License: CC0 1.0 Universal — https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded 2026-10-17, original 1K diffuse/normal/ARM maps.
+All 7348 source triangles and UVs retained; body, handle and cap split for
+interaction. Only coordinate conversion, translation, rotation and uniform
+scale. Receiving vessel and funnel retain existing gameplay geometry.
+Source and conversion: docs/source-assets/ready-props/README.md and manifest.json.

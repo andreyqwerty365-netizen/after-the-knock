@@ -1,0 +1,22 @@
+RATION CRATE AND FOOD PACKAGES — ASSET CREDITS
+
+Wooden Military Crate by Prabhjinder Singh, Poly Haven.
+Source: https://polyhaven.com/a/wooden_military_crate
+
+Long Life Food by Mia Pecina Zorko, Poly Haven.
+Source: https://polyhaven.com/a/long_life_food
+The sardines node is used for the three ration packages.
+
+Both original assets are dedicated to the public domain under CC0 1.0.
+License: https://polyhaven.com/license
+CC0 text: https://creativecommons.org/publicdomain/zero/1.0/
+
+Downloaded from ordinary public Poly Haven asset/API links on 2026-10-15.
+Adaptations: metre dimensions, front-axis orientation, two outer moving
+latches retained while the unused central moving latch is omitted,
+separate body/lid/latch pivots, packaging dimensions, and a deterministic
+ARM-to-Unity metallic/smoothness/occlusion channel conversion.
+Original ready geometry, UV artwork and smooth normals are preserved;
+normals are transformed with the inverse transpose for depth scaling.
+The three food resources share one original mesh and texture atlas.
+Runtime presentation adds the damaged-package marker and interaction.

@@ -1,0 +1,16 @@
+MEDICINE CABINET — SOURCE CREDITS
+
+Pill bottle by Poly by Google, via Poly Pizza.
+https://poly.pizza/m/1rtnvryfQZl
+License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+Downloaded 2026-10-17. Original body and cap retained (500 triangles),
+loose pills excluded, original UV/texture retained, uniform normalization
+0.18m high. Three instances carry fictional gameplay inspection tags.
+Source and conversion: docs/source-assets/ready-props/README.md and manifest.json.
+
+Reusable latch and metal contact recordings (CC0 1.0 Universal):
+DoorLock.wav by Cough-E — https://opengameart.org/content/door-lock-sounds
+metal_04.ogg / metal_01.ogg by rubberduck — https://opengameart.org/content/100-cc0-sfx
+https://creativecommons.org/publicdomain/zero/1.0/
+Detailed original provenance: Resources/Audio/Toolbox/SOURCE.json and LICENSE.txt.

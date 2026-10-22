@@ -1,0 +1,20 @@
+VINYL RECORD PLAYER — ASSET CREDITS
+
+3D model: "Record player" by Poly by Google, via Poly Pizza.
+Source: https://poly.pizza/m/4-d0cvpHjpS
+License: Creative Commons Attribution 3.0 Unported (CC BY 3.0).
+License URL: https://creativecommons.org/licenses/by/3.0/
+Game adaptations: normalized dimensions and axis orientation, adjusted
+materials, removed Text002 branding, separately articulated original mesh
+groups, additional physical vinyl record and control parts.
+
+Music recording: "Almost New" Kevin MacLeod (incompetech.com).
+ISRC: USUAN1800008
+Source: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800008
+Licensed under Creative Commons: By Attribution 4.0 License (CC BY 4.0).
+License URL: https://creativecommons.org/licenses/by/4.0/
+Playback loops and volume adjustments for the game; original recording
+file is unchanged.
+
+The accompanying source model and recording were obtained from ordinary
+public downloads on the listed sites on 2026-10-14 without authentication.
